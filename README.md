@@ -8,6 +8,7 @@ Compressed product videos extracted from `products_export_1.csv` and organized b
 - Files named `<variant_id>_01.mp4`, `<variant_id>_02.mp4`, etc.
 - `manifest.csv` — one row per stored video, with status and original/compressed sizes.
 - `url_map.csv` — every URL from the CSV mapped to the stored file, including duplicates.
+- `video_links_with_product_names.xlsx` — Excel sheet of all video links with product names.
 - `scripts/` — the downloader/compressor used to build this dataset.
 
 ## Source data
